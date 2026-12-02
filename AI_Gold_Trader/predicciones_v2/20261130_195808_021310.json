@@ -1,0 +1,740 @@
+{
+  "version": "2.0_EXPERIMENTAL",
+  "modelo": "gpt-4.1-mini",
+  "fecha_envio": "2026-11-30T19:58:02.273406-05:00",
+  "fecha_respuesta": "2026-11-30T19:58:08.021310-05:00",
+  "duracion_consulta_s": 5.747904,
+  "fecha_referencia": "2026-11-30T20:00:00-05:00",
+  "fecha_objetivo": "2026-11-30T20:15:00-05:00",
+  "horizonte_minutos": 15,
+  "contexto": {
+    "analisis_tecnico": {
+      "proyecto": "AI Gold Trader",
+      "instrumento": "XAUUSDm",
+      "modo": "Investigación DEMO",
+      "zona_horaria": "America/Bogota",
+      "fecha_generacion": "2026-11-30T19:57:04.390446-05:00",
+      "cotizacion": {
+        "bid": 3611.923,
+        "ask": 3612.123,
+        "spread": 0.2,
+        "fecha_tick": "2026-11-30T19:57:04-05:00"
+      },
+      "advertencias": {
+        "machine_learning_validado": false,
+        "backtesting_rentable": false,
+        "noticias_disponibles": true,
+        "ejecucion_permitida": false
+      },
+      "temporalidades": {
+        "M1": {
+          "resumen": {
+            "Precio": 3611.798,
+            "Tendencia": "BAJISTA",
+            "RSI": 52.09,
+            "Estado RSI": "Neutral",
+            "Momentum": "Positivo",
+            "ATR": 1.866,
+            "Volatilidad": "NORMAL",
+            "Soporte": 3605.169,
+            "Resistencia": 3612.902,
+            "Volumen relativo": 1.05,
+            "Fecha_apertura_vela": "2026-11-30T19:55:00-05:00",
+            "ATR_porcentaje": 0.0517,
+            "Estructura_SMC": "BAJISTA",
+            "Swing_High": 3612.748,
+            "Swing_Low": 3609.001,
+            "FVG_alcistas_50": 4,
+            "FVG_bajistas_50": 6,
+            "Barridos_superiores_50": 5,
+            "Barridos_inferiores_50": 3
+          },
+          "eventos_recientes": [
+            {
+              "time": "2026-11-30T19:02:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3618.281
+            },
+            {
+              "time": "2026-11-30T19:09:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3609.993
+            },
+            {
+              "time": "2026-11-30T19:38:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3607.839
+            }
+          ],
+          "ultimas_velas": [
+            {
+              "time": "2026-11-30T19:51:00-05:00",
+              "open": 3610.012,
+              "high": 3610.627,
+              "low": 3609.201,
+              "close": 3609.625,
+              "tick_volume": 142
+            },
+            {
+              "time": "2026-11-30T19:52:00-05:00",
+              "open": 3609.674,
+              "high": 3611.198,
+              "low": 3609.434,
+              "close": 3611.198,
+              "tick_volume": 168
+            },
+            {
+              "time": "2026-11-30T19:53:00-05:00",
+              "open": 3611.151,
+              "high": 3611.808,
+              "low": 3610.616,
+              "close": 3611.697,
+              "tick_volume": 157
+            },
+            {
+              "time": "2026-11-30T19:54:00-05:00",
+              "open": 3611.532,
+              "high": 3612.318,
+              "low": 3611.154,
+              "close": 3611.181,
+              "tick_volume": 202
+            },
+            {
+              "time": "2026-11-30T19:55:00-05:00",
+              "open": 3611.131,
+              "high": 3611.798,
+              "low": 3610.349,
+              "close": 3611.798,
+              "tick_volume": 205
+            }
+          ]
+        },
+        "M5": {
+          "resumen": {
+            "Precio": 3611.181,
+            "Tendencia": "BAJISTA",
+            "RSI": 38.56,
+            "Estado RSI": "Neutral",
+            "Momentum": "Negativo",
+            "ATR": 4.535,
+            "Volatilidad": "NORMAL",
+            "Soporte": 3605.169,
+            "Resistencia": 3634.365,
+            "Volumen relativo": 0.95,
+            "Fecha_apertura_vela": "2026-11-30T19:50:00-05:00",
+            "ATR_porcentaje": 0.1256,
+            "Estructura_SMC": "BAJISTA",
+            "Swing_High": 3613.381,
+            "Swing_Low": 3606.277,
+            "FVG_alcistas_50": 2,
+            "FVG_bajistas_50": 8,
+            "Barridos_superiores_50": 1,
+            "Barridos_inferiores_50": 6
+          },
+          "eventos_recientes": [
+            {
+              "time": "2026-11-30T15:05:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3625.815
+            },
+            {
+              "time": "2026-11-30T15:50:00-05:00",
+              "EVENTO": "CHoCH ALCISTA",
+              "close": 3634.83
+            },
+            {
+              "time": "2026-11-30T18:50:00-05:00",
+              "EVENTO": "CHoCH BAJISTA",
+              "close": 3620.54
+            }
+          ],
+          "ultimas_velas": [
+            {
+              "time": "2026-11-30T19:30:00-05:00",
+              "open": 3609.836,
+              "high": 3613.381,
+              "low": 3609.076,
+              "close": 3612.519,
+              "tick_volume": 924
+            },
+            {
+              "time": "2026-11-30T19:35:00-05:00",
+              "open": 3612.474,
+              "high": 3612.902,
+              "low": 3607.038,
+              "close": 3607.371,
+              "tick_volume": 997
+            },
+            {
+              "time": "2026-11-30T19:40:00-05:00",
+              "open": 3607.619,
+              "high": 3612.433,
+              "low": 3605.169,
+              "close": 3610.837,
+              "tick_volume": 1181
+            },
+            {
+              "time": "2026-11-30T19:45:00-05:00",
+              "open": 3610.791,
+              "high": 3612.748,
+              "low": 3609.001,
+              "close": 3609.613,
+              "tick_volume": 893
+            },
+            {
+              "time": "2026-11-30T19:50:00-05:00",
+              "open": 3609.697,
+              "high": 3612.318,
+              "low": 3609.201,
+              "close": 3611.181,
+              "tick_volume": 821
+            }
+          ]
+        },
+        "M15": {
+          "resumen": {
+            "Precio": 3610.837,
+            "Tendencia": "INDEFINIDA / MIXTA",
+            "RSI": 32.15,
+            "Estado RSI": "Neutral",
+            "Momentum": "Negativo",
+            "ATR": 7.502,
+            "Volatilidad": "NORMAL",
+            "Soporte": 3606.277,
+            "Resistencia": 3639.799,
+            "Volumen relativo": 1.29,
+            "Fecha_apertura_vela": "2026-11-30T19:30:00-05:00",
+            "ATR_porcentaje": 0.2078,
+            "Estructura_SMC": "BAJISTA",
+            "Swing_High": 3635.861,
+            "Swing_Low": 3623.368,
+            "FVG_alcistas_50": 3,
+            "FVG_bajistas_50": 9,
+            "Barridos_superiores_50": 1,
+            "Barridos_inferiores_50": 1
+          },
+          "eventos_recientes": [
+            {
+              "time": "2026-11-30T07:00:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3644.449
+            },
+            {
+              "time": "2026-11-30T08:15:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3638.17
+            },
+            {
+              "time": "2026-11-30T18:45:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3619.907
+            }
+          ],
+          "ultimas_velas": [
+            {
+              "time": "2026-11-30T18:30:00-05:00",
+              "open": 3629.335,
+              "high": 3630.696,
+              "low": 3624.4,
+              "close": 3627.122,
+              "tick_volume": 1903
+            },
+            {
+              "time": "2026-11-30T18:45:00-05:00",
+              "open": 3627.13,
+              "high": 3627.474,
+              "low": 3619.211,
+              "close": 3619.907,
+              "tick_volume": 1811
+            },
+            {
+              "time": "2026-11-30T19:00:00-05:00",
+              "open": 3620.021,
+              "high": 3623.369,
+              "low": 3606.277,
+              "close": 3612.435,
+              "tick_volume": 4523
+            },
+            {
+              "time": "2026-11-30T19:15:00-05:00",
+              "open": 3612.516,
+              "high": 3613.134,
+              "low": 3609.438,
+              "close": 3609.887,
+              "tick_volume": 2907
+            },
+            {
+              "time": "2026-11-30T19:30:00-05:00",
+              "open": 3609.836,
+              "high": 3613.381,
+              "low": 3605.169,
+              "close": 3610.837,
+              "tick_volume": 3102
+            }
+          ]
+        },
+        "M30": {
+          "resumen": {
+            "Precio": 3609.887,
+            "Tendencia": "INDEFINIDA / MIXTA",
+            "RSI": 35.29,
+            "Estado RSI": "Neutral",
+            "Momentum": "Negativo",
+            "ATR": 11.708,
+            "Volatilidad": "NORMAL",
+            "Soporte": 3608.353,
+            "Resistencia": 3661.204,
+            "Volumen relativo": 0.91,
+            "Fecha_apertura_vela": "2026-11-30T19:00:00-05:00",
+            "ATR_porcentaje": 0.3243,
+            "Estructura_SMC": "BAJISTA",
+            "Swing_High": 3644.635,
+            "Swing_Low": 3624.856,
+            "FVG_alcistas_50": 4,
+            "FVG_bajistas_50": 5,
+            "Barridos_superiores_50": 1,
+            "Barridos_inferiores_50": 3
+          },
+          "eventos_recientes": [
+            {
+              "time": "2026-11-30T01:30:00-05:00",
+              "EVENTO": "CHoCH BAJISTA",
+              "close": 3657.502
+            },
+            {
+              "time": "2026-11-30T07:30:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3645.286
+            },
+            {
+              "time": "2026-11-30T18:30:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3619.907
+            }
+          ],
+          "ultimas_velas": [
+            {
+              "time": "2026-11-30T16:00:00-05:00",
+              "open": 3625.691,
+              "high": 3629.995,
+              "low": 3623.368,
+              "close": 3628.093,
+              "tick_volume": 3747
+            },
+            {
+              "time": "2026-11-30T16:30:00-05:00",
+              "open": 3628.299,
+              "high": 3628.998,
+              "low": 3625.058,
+              "close": 3627.213,
+              "tick_volume": 2812
+            },
+            {
+              "time": "2026-11-30T18:00:00-05:00",
+              "open": 3629.113,
+              "high": 3635.861,
+              "low": 3626.559,
+              "close": 3629.056,
+              "tick_volume": 3435
+            },
+            {
+              "time": "2026-11-30T18:30:00-05:00",
+              "open": 3629.335,
+              "high": 3630.696,
+              "low": 3619.211,
+              "close": 3619.907,
+              "tick_volume": 3714
+            },
+            {
+              "time": "2026-11-30T19:00:00-05:00",
+              "open": 3620.021,
+              "high": 3623.369,
+              "low": 3606.277,
+              "close": 3609.887,
+              "tick_volume": 7430
+            }
+          ]
+        },
+        "H1": {
+          "resumen": {
+            "Precio": 3619.907,
+            "Tendencia": "INDEFINIDA / MIXTA",
+            "RSI": 46.42,
+            "Estado RSI": "Neutral",
+            "Momentum": "Negativo",
+            "ATR": 18.852,
+            "Volatilidad": "NORMAL",
+            "Soporte": 3608.353,
+            "Resistencia": 3677.88,
+            "Volumen relativo": 0.44,
+            "Fecha_apertura_vela": "2026-11-30T18:00:00-05:00",
+            "ATR_porcentaje": 0.5208,
+            "Estructura_SMC": "BAJISTA",
+            "Swing_High": 3661.204,
+            "Swing_Low": 3608.353,
+            "FVG_alcistas_50": 5,
+            "FVG_bajistas_50": 1,
+            "Barridos_superiores_50": 1,
+            "Barridos_inferiores_50": 0
+          },
+          "eventos_recientes": [
+            {
+              "time": "2026-11-26T05:00:00-05:00",
+              "EVENTO": "CHoCH BAJISTA",
+              "close": 3555.573
+            },
+            {
+              "time": "2026-11-29T18:00:00-05:00",
+              "EVENTO": "CHoCH ALCISTA",
+              "close": 3693.793
+            },
+            {
+              "time": "2026-11-30T07:00:00-05:00",
+              "EVENTO": "CHoCH BAJISTA",
+              "close": 3645.286
+            }
+          ],
+          "ultimas_velas": [
+            {
+              "time": "2026-11-30T13:00:00-05:00",
+              "open": 3642.449,
+              "high": 3643.173,
+              "low": 3631.987,
+              "close": 3633.018,
+              "tick_volume": 11022
+            },
+            {
+              "time": "2026-11-30T14:00:00-05:00",
+              "open": 3632.943,
+              "high": 3635.749,
+              "low": 3627.376,
+              "close": 3630.297,
+              "tick_volume": 9846
+            },
+            {
+              "time": "2026-11-30T15:00:00-05:00",
+              "open": 3630.253,
+              "high": 3635.097,
+              "low": 3625.152,
+              "close": 3625.596,
+              "tick_volume": 11866
+            },
+            {
+              "time": "2026-11-30T16:00:00-05:00",
+              "open": 3625.691,
+              "high": 3629.995,
+              "low": 3623.368,
+              "close": 3627.213,
+              "tick_volume": 6559
+            },
+            {
+              "time": "2026-11-30T18:00:00-05:00",
+              "open": 3629.113,
+              "high": 3635.861,
+              "low": 3619.211,
+              "close": 3619.907,
+              "tick_volume": 7149
+            }
+          ]
+        },
+        "H4": {
+          "resumen": {
+            "Precio": 3619.907,
+            "Tendencia": "BAJISTA",
+            "RSI": 51.08,
+            "Estado RSI": "Neutral",
+            "Momentum": "Positivo",
+            "ATR": 44.098,
+            "Volatilidad": "NORMAL",
+            "Soporte": 3426.354,
+            "Resistencia": 3704.741,
+            "Volumen relativo": 0.29,
+            "Fecha_apertura_vela": "2026-11-30T15:00:00-05:00",
+            "ATR_porcentaje": 1.2182,
+            "Estructura_SMC": "ALCISTA",
+            "Swing_High": 3704.741,
+            "Swing_Low": 3426.354,
+            "FVG_alcistas_50": 7,
+            "FVG_bajistas_50": 8,
+            "Barridos_superiores_50": 0,
+            "Barridos_inferiores_50": 0
+          },
+          "eventos_recientes": [
+            {
+              "time": "2026-11-17T19:00:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3788.371
+            },
+            {
+              "time": "2026-11-25T03:00:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3490.673
+            },
+            {
+              "time": "2026-11-29T15:00:00-05:00",
+              "EVENTO": "CHoCH ALCISTA",
+              "close": 3693.793
+            }
+          ],
+          "ultimas_velas": [
+            {
+              "time": "2026-11-29T23:00:00-05:00",
+              "open": 3663.945,
+              "high": 3676.907,
+              "low": 3646.189,
+              "close": 3653.917,
+              "tick_volume": 62642
+            },
+            {
+              "time": "2026-11-30T03:00:00-05:00",
+              "open": 3653.86,
+              "high": 3665.825,
+              "low": 3647.045,
+              "close": 3651.445,
+              "tick_volume": 45663
+            },
+            {
+              "time": "2026-11-30T07:00:00-05:00",
+              "open": 3651.549,
+              "high": 3661.204,
+              "low": 3608.353,
+              "close": 3640.621,
+              "tick_volume": 98674
+            },
+            {
+              "time": "2026-11-30T11:00:00-05:00",
+              "open": 3640.569,
+              "high": 3644.635,
+              "low": 3624.856,
+              "close": 3630.297,
+              "tick_volume": 51500
+            },
+            {
+              "time": "2026-11-30T15:00:00-05:00",
+              "open": 3630.253,
+              "high": 3635.861,
+              "low": 3619.211,
+              "close": 3619.907,
+              "tick_volume": 25574
+            }
+          ]
+        },
+        "D1": {
+          "resumen": {
+            "Precio": 3619.907,
+            "Tendencia": "BAJISTA",
+            "RSI": 37.83,
+            "Estado RSI": "Neutral",
+            "Momentum": "Negativo",
+            "ATR": 95.817,
+            "Volatilidad": "ALTA",
+            "Soporte": 3426.354,
+            "Resistencia": 4148.654,
+            "Volumen relativo": 1.21,
+            "Fecha_apertura_vela": "2026-11-29T19:00:00-05:00",
+            "ATR_porcentaje": 2.647,
+            "Estructura_SMC": "BAJISTA",
+            "Swing_High": 4148.654,
+            "Swing_Low": 3426.354,
+            "FVG_alcistas_50": 4,
+            "FVG_bajistas_50": 10,
+            "Barridos_superiores_50": 0,
+            "Barridos_inferiores_50": 4
+          },
+          "eventos_recientes": [
+            {
+              "time": "2026-10-29T19:00:00-05:00",
+              "EVENTO": "BOS BAJISTA",
+              "close": 3875.703
+            },
+            {
+              "time": "2026-11-04T19:00:00-05:00",
+              "EVENTO": "CHoCH ALCISTA",
+              "close": 4085.889
+            },
+            {
+              "time": "2026-11-15T19:00:00-05:00",
+              "EVENTO": "CHoCH BAJISTA",
+              "close": 3862.794
+            }
+          ],
+          "ultimas_velas": [
+            {
+              "time": "2026-11-23T19:00:00-05:00",
+              "open": 3631.621,
+              "high": 3678.343,
+              "low": 3546.563,
+              "close": 3551.081,
+              "tick_volume": 494148
+            },
+            {
+              "time": "2026-11-24T19:00:00-05:00",
+              "open": 3551.131,
+              "high": 3589.894,
+              "low": 3426.354,
+              "close": 3576.422,
+              "tick_volume": 786600
+            },
+            {
+              "time": "2026-11-25T19:00:00-05:00",
+              "open": 3576.369,
+              "high": 3607.315,
+              "low": 3551.291,
+              "close": 3566.599,
+              "tick_volume": 323459
+            },
+            {
+              "time": "2026-11-28T19:00:00-05:00",
+              "open": 3650.203,
+              "high": 3703.246,
+              "low": 3649.941,
+              "close": 3693.793,
+              "tick_volume": 14036
+            },
+            {
+              "time": "2026-11-29T19:00:00-05:00",
+              "open": 3693.845,
+              "high": 3704.741,
+              "low": 3608.353,
+              "close": 3619.907,
+              "tick_volume": 402311
+            }
+          ]
+        }
+      },
+      "backtesting_historico": [
+        {
+          "Umbral": 0.5,
+          "Operaciones": 3958,
+          "Win Rate (%)": 49.0652,
+          "Resultado neto": -979.576,
+          "Expectativa": -0.2475,
+          "Profit Factor": 0.8809
+        },
+        {
+          "Umbral": 0.55,
+          "Operaciones": 1267,
+          "Win Rate (%)": 49.8816,
+          "Resultado neto": -153.304,
+          "Expectativa": -0.121,
+          "Profit Factor": 0.9413
+        },
+        {
+          "Umbral": 0.6,
+          "Operaciones": 260,
+          "Win Rate (%)": 49.6154,
+          "Resultado neto": -33.028,
+          "Expectativa": -0.127,
+          "Profit Factor": 0.954
+        }
+      ]
+    },
+    "analisis_fundamental": {
+      "fecha_consulta": "2026-11-30T19:57:04.440185-05:00",
+      "noticias_fed": [
+        {
+          "Fecha": "2026-11-25T12:25:00.000Z",
+          "Fuente": "Federal Reserve",
+          "Categoria": "Discursos FED",
+          "Titulo": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+          "Enlace": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
+        },
+        {
+          "Fecha": "2026-11-24T19:00:00.000Z",
+          "Fuente": "Federal Reserve",
+          "Categoria": "Politica monetaria",
+          "Titulo": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+          "Enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+        }
+      ],
+      "errores_fed": {},
+      "calendario_disponible": true,
+      "calendario_en_tiempo_real": false,
+      "fecha_verificacion_bls": "2026-11-30T00:00:00-05:00",
+      "alerta": {
+        "Estado": "NORMAL",
+        "Evento": "Employment Situation (NFP)",
+        "Fecha": "2026-12-04T08:30:00-05:00",
+        "Minutos restantes": 5073.06
+      },
+      "eventos": [
+        {
+          "Fecha Colombia": "2026-12-01T15:00:00.000Z",
+          "Pais": "Estados Unidos",
+          "Evento": "Job Openings (JOLTS)",
+          "Impacto estimado": "MEDIA",
+          "Horas restantes": 14.05,
+          "Fuente": "BLS - Respaldo manual"
+        },
+        {
+          "Fecha Colombia": "2026-12-04T13:30:00.000Z",
+          "Pais": "Estados Unidos",
+          "Evento": "Employment Situation (NFP)",
+          "Impacto estimado": "ALTA",
+          "Horas restantes": 84.55,
+          "Fuente": "BLS - Respaldo manual"
+        },
+        {
+          "Fecha Colombia": "2026-12-08T13:30:00.000Z",
+          "Pais": "Estados Unidos",
+          "Evento": "Productivity and Costs",
+          "Impacto estimado": "MEDIA",
+          "Horas restantes": 180.55,
+          "Fuente": "BLS - Respaldo manual"
+        },
+        {
+          "Fecha Colombia": "2026-12-10T13:30:00.000Z",
+          "Pais": "Estados Unidos",
+          "Evento": "Consumer Price Index (CPI)",
+          "Impacto estimado": "ALTA",
+          "Horas restantes": 228.55,
+          "Fuente": "BLS - Respaldo manual"
+        },
+        {
+          "Fecha Colombia": "2026-12-10T13:30:00.000Z",
+          "Pais": "Estados Unidos",
+          "Evento": "Real Earnings",
+          "Impacto estimado": "MEDIA",
+          "Horas restantes": 228.55,
+          "Fuente": "BLS - Respaldo manual"
+        }
+      ],
+      "limitaciones": [
+        "Solo titulares oficiales de la FED",
+        "Calendario BLS de respaldo manual",
+        "Cobertura economica parcial",
+        "Sin datos de consenso del mercado",
+        "Sin resultados macroeconomicos en tiempo real"
+      ]
+    },
+    "horizonte_prediccion_minutos": 15,
+    "modo": "INVESTIGACION_PAPER_TRADING"
+  },
+  "respuesta_ia": {
+    "sesgo_direccional": "BAJISTA",
+    "decision": "WAIT",
+    "incertidumbre": "MEDIA",
+    "analisis_tecnico": "La mayoría de temporalidades relevantes (M1, M5, M15, M30, H1, D1) muestran estructuras y eventos recientes bajistas (varios BOS bajistas), con momentum negativo en M5 y M15, y RSI bajistas moderados. La volatilidad es normal y el precio está próximo a soportes importantes pero sin señales claras de reversión inmediata.",
+    "analisis_smc": "La estructura SMC predominante en múltiples marcos temporales es bajista, con confirmaciones recientes de BOS bajistas, indicando control de Smart Money por la tendencia descendente.",
+    "analisis_fundamental": "No hay noticias recientes con impacto inmediato. Próximos eventos económicas relevantes (JOLTS y NFP) son posteriores al horizonte de 15 minutos de análisis, lo que reduce la influencia de factores fundamentales inmediatos.",
+    "factores_alcistas": [
+      "Volatilidad normal que permite movimientos contrarios",
+      "Soporte en niveles cercanos (3605) que puede limitar caídas"
+    ],
+    "factores_bajistas": [
+      "Estructuras SMC bajistas en varios marcos (M1, M5, M15, D1)",
+      "Eventos recientes de BOS bajistas",
+      "Momentum y RSI en niveles bajos o descendentes"
+    ],
+    "riesgos": [
+      "Limitada información fundamental inmediata",
+      "Backtesting histórico con resultado neto negativo reduce confianza en señal",
+      "Posible reacción técnica en soporte inmediato que podría frenar caída"
+    ],
+    "justificacion": "El análisis multitemporal técnico y de Smart Money apunta a un sesgo bajista consistente. Sin embargo, la ausencia de señales fuertes de continuación inmediata y la proximidad a soporte relevante, junto con la incertidumbre inherente y limitaciones del backtesting, aconsejan esperar antes de tomar posición en el corto plazo."
+  },
+  "estado_evaluacion": "PENDIENTE",
+  "tokens_entrada": 5435,
+  "tokens_salida": 384,
+  "ejecucion": "SIN OPERACIONES"
+}

@@ -1,0 +1,23 @@
+{
+  "inicio_utc": "2026-12-01T01:43:30.944214+00:00",
+  "modo": "CICLO_DEMO",
+  "simbolo": "XAUUSDm",
+  "estado": "ERROR_O_BLOQUEADO",
+  "envio_orden_intentado": false,
+  "conexion_mt5": {
+    "estado": "OK",
+    "servidor": "Exness-MT5Trial11",
+    "cuenta": "DEMO",
+    "bid": 3607.052,
+    "ask": 3607.252,
+    "edad_tick_s": -0.7714204788208008
+  },
+  "openai": {
+    "estado": "OK",
+    "modelo": "gpt-4.1-mini",
+    "tokens_entrada": 11,
+    "tokens_salida": 2
+  },
+  "error": "Trading algorítmico/API deshabilitado en MT5 o en la cuenta",
+  "fin_utc": "2026-12-01T01:43:32.450840+00:00"
+}

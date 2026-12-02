@@ -1,0 +1,5 @@
+﻿Modelo,Observaciones,Aciertos,Errores,Accuracy (%)
+Baseline alcista,1,1,0,100.0
+Baseline momentum,1,1,0,100.0
+Acierto IA,1,0,1,0.0
+Baseline bajista,1,0,1,0.0

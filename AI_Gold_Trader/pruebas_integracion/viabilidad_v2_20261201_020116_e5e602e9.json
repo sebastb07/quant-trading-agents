@@ -1,0 +1,65 @@
+{
+  "modo": "SOLO_DIAGNOSTICO",
+  "simbolo": "XAUUSDm",
+  "inicio_utc": "2026-12-01T02:01:16.843264+00:00",
+  "envio_orden_intentado": false,
+  "consultas_openai": 0,
+  "estado": "DIAGNOSTICO_COMPLETO",
+  "planes": [
+    {
+      "direccion": "BUY",
+      "atr_m5": 7.227825854811514,
+      "capital_referencia_usd": 99.44,
+      "riesgo_maximo_usd": 0.9944,
+      "estado": "RECHAZADO",
+      "spread": 0.20000000000027285,
+      "volumen": 0.01,
+      "entrada": 3591.536,
+      "sl": 3584.308,
+      "tp": 3605.992,
+      "distancia_sl": 7.2280000000000655,
+      "distancia_minima_broker": 0.0,
+      "perdida_estimada_usd": 7.43,
+      "beneficio_bruto_estimado_usd": 14.45,
+      "margen_estimado_usd": 1.8,
+      "motivo": "El lote mínimo supera el presupuesto de riesgo con SL de 1 ATR"
+    },
+    {
+      "direccion": "SELL",
+      "atr_m5": 7.227825854811514,
+      "capital_referencia_usd": 99.44,
+      "riesgo_maximo_usd": 0.9944,
+      "estado": "RECHAZADO",
+      "spread": 0.20000000000027285,
+      "volumen": 0.01,
+      "entrada": 3591.336,
+      "sl": 3598.564,
+      "tp": 3576.88,
+      "distancia_sl": 7.2280000000000655,
+      "distancia_minima_broker": 0.0,
+      "perdida_estimada_usd": 7.42,
+      "beneficio_bruto_estimado_usd": 14.46,
+      "margen_estimado_usd": 1.8,
+      "motivo": "El lote mínimo supera el presupuesto de riesgo con SL de 1 ATR"
+    }
+  ],
+  "balance": 99.44,
+  "equity": 99.44,
+  "permisos": {
+    "algo_trading": false,
+    "api_python": true,
+    "cuenta_trading": true,
+    "cuenta_robots": true
+  },
+  "atr_m5": 7.227825854811514,
+  "bid": 3591.336,
+  "ask": 3591.536,
+  "edad_tick_s": -0.6903407573699951,
+  "fin_utc": "2026-12-01T02:01:25.158445+00:00",
+  "limitaciones": [
+    "No envía órdenes ni realiza order_check",
+    "No incluye comisiones ni swaps",
+    "Deslizamiento reservado no garantiza pérdida máxima",
+    "1 ATR y 1% son parámetros experimentales, no estrategia validada"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "saldo_inicial": 100.0,
+  "saldo": 100.0,
+  "saldo_inicio_dia": 100.0,
+  "posicion_abierta": null,
+  "operaciones_diarias": 0,
+  "resultado_diario": 0.0,
+  "historial": [],
+  "modo": "PAPER_TRADING",
+  "fecha_dia": "2026-11-30",
+  "consultas_ia": 7,
+  "tokens_entrada": 31968,
+  "tokens_salida": 3145,
+  "ultima_vela_analizada": "2026-11-30T18:55:00-05:00",
+  "decisiones": [
+    {
+      "fecha": "2026-11-30T18:20:54.564878-05:00",
+      "vela_m5": "2026-11-30T18:15:00-05:00",
+      "respuesta_ia": {
+        "decision": "WAIT",
+        "contexto": "Análisis multitemporal de XAUUSD muestra contradicciones significativas entre marcos temporales. En M1, la estructura SMC es bajista con momentum negativo y alta volatilidad, aunque recientes eventos mixtos (CHoCH alcista y bajista) generan confusión. M5 presenta estructura alcista y momentum positivo, mientras que M15 y M30 vuelven a estructuras bajistas con momentum negativo o mixto. H1 y D1 confirman una tendencia bajista con momentum negativo y volatilidad normal a alta. Soportes y resistencias clave se localizan en 3608 (soporte) y 3635-3644 (resistencias). El spread es bajo (0.2), pero la calidad de datos no elimina la incertidumbre dada la falta de noticias y ML no validado, junto con backtesting que presenta pérdidas probables.",
+        "argumentos_favor": [
+          "En M5 la estructura SMC es alcista y momentum positivo, sugiriendo posible subida en corto plazo.",
+          "soportes claves en niveles cercanos pueden brindar piso para rebote.",
+          "Eventos recientes en M1 y M5 muestran cambios de estructura que podrían anticipar reversión alcista."
+        ],
+        "argumentos_contra": [
+          "M1, M15, M30 y H1 presentan estructuras bajistas con momentum negativo o mixto, indicando presión vendedora.",
+          "Tendencia en temporalidades mayores (H1, D1) sigue siendo bajista, lo que genera contradicción con señales alcistas menores.",
+          "Backtesting histórico muestra expectativa negativa, indicando baja efectividad de operaciones en este contexto.",
+          "Riesgo alto debido a volatilidad alta en M1 y falta de confirmaciones claras en tendencias."
+        ],
+        "justificacion": "Dadas las señales contradictorias entre marcos temporales y la ausencia de confirmaciones sólidas de cambio de tendencia, además del historial de backtesting negativo y la alta volatilidad, la mejor opción es esperar para recopilar mayor evidencia que permita decidir con mayor certeza entre compra o venta.",
+        "incertidumbre": "ALTA"
+      },
+      "resultado_gestor": "ESPERAR"
+    },
+    {
+      "fecha": "2026-11-30T18:27:00.788628-05:00",
+      "vela_m5": "2026-11-30T18:20:00-05:00",
+      "respuesta_ia": {
+        "decision": "WAIT",
+        "contexto": "El análisis multitemporal del XAUUSD muestra una tendencia indefinida o mixta en la mayoría de temporalidades menores (M1, M5, M15, M30, H1), con señales contradictorias en estructura SMC entre alcista y bajista, momentum cambiante y niveles de RSI neutrales. Aunque hay eventos recientes alcistas en marcos cortos, la tendencia en temporalidades mayores (H4, D1) se mantiene bajista con momentum y estructura SMC negativas, lo que genera contradicción en la dirección principal. La volatilidad es normal a alta, pero el spread es bajo, lo que facilita la operativa, sin embargo, la calidad de datos no permite confirmar un patrón claro y consistente. Finalmente, el backtesting histórico arroja resultados negativos, indicando baja certeza en la operativa basada en estas señales.",
+        "argumentos_favor": [
+          "Eventos alcistas recientes en temporalidades cortas (M1 y M5) mostrando posibles giros temporales.",
+          "Momentum positivo en temporalidades medias como M5 y M15.",
+          "Volatilidad adecuada para aprovechar movimientos.",
+          "RSI neutrales, evitando condiciones extremas de sobrecompra o sobreventa."
+        ],
+        "argumentos_contra": [
+          "Estructura SMC inconsistentemente señalando bajista en temporalidades mayores (M15, M30, H1), lo que indica presión bajista predominante.",
+          "Tendencias indefinidas y mixtas en muchas temporalidades, dificultando una dirección clara.",
+          "Contradicción entre señales alcistas en corto plazo y bajistas en mediano y largo plazo.",
+          "Backtesting histórico negativo, con expectativacon resultados netos negativos y profit factor bajo.",
+          "Momentum negativo en temporalidades mayores (H1 y D1)."
+        ],
+        "justificacion": "Dado que las temporalidades inferiores muestran señales mixtas y los marcos superiores mantienen una estructura bajista y momentum negativo, junto con resultados negativos en backtesting, existe demasiada incertidumbre y contradicción en la información para tomar una posición clara. Priorizar una decisión WAIT es prudente hasta que se generen señales más consistentes y alineadas multidireccionalmente.",
+        "incertidumbre": "ALTA"
+      },
+      "resultado_gestor": "ESPERAR"
+    },
+    {
+      "fecha": "2026-11-30T18:30:01.813864-05:00",
+      "vela_m5": "2026-11-30T18:25:00-05:00",
+      "respuesta_ia": {
+        "decision": "WAIT",
+        "contexto": "El análisis multitemporal del XAUUSD muestra señales mixtas y confusas. En temporalidad M1 y M5, existen estructuras y eventos contradictorios (CHoCHs alcistas y bajistas alternados), con Momentum negativo en M1 y positivo en M5. Tendencias generales son bajistas en M1 y M5, mixtas o indefinidas en M15, M30 y H1, y bajista en D1 y H4. Hay diferencias en las estructuras SMC entre temporalidades bajas y altas. RSI en rango neutral en casi todas las temporalidades, sin claros extremos. La volatilidad es normal excepto en D1 donde es alta. Spread es aceptable y datos de calidad razonable. No hay noticias disponibles y el backtesting arroja pérdidas netas, lo cual aumenta la incertidumbre. Por lo tanto, la evidencia actual es insuficiente y contradictoria para asumir una hipótesis alcista o bajista clara.",
+        "argumentos_favor": [
+          "Eventos recientes muestran tanto BOS y CHoCH alcistas en M5 que pueden indicar intención de reversión alcista a corto plazo.",
+          "Momentum positivo en M5 y M15 sugiere cierta fuerza compradora momentánea.",
+          "Volatilidad normal permite condiciones técnicas estables para tomar decisión futura."
+        ],
+        "argumentos_contra": [
+          "Tendencias predominantes en temporalidades mayores (H1, D1, H4) son bajistas o indefinidas pero con estructura SMC bajista, lo que no apoya un movimiento alcista sostenido.",
+          "Eventos recientes en M1 muestran CHoCH bajista y Momentum negativo, indicando presión vendedora en muy corto plazo.",
+          "Backtesting muestra resultados negativos continuos, lo que implica baja probabilidad de éxito basado en este método.",
+          "RSI en niveles neutrales y estructura de mercado contradictoria entre temporalidades, genera incertidumbre adicional."
+        ],
+        "justificacion": "Dada la presencia de señales contradictorias entre las diferentes temporalidades, la volatilidad normal pero sin confirmaciones sólidas, junto con un backtesting poco rentable, se prioriza la prudencia y se recomienda esperar antes de asumir una posición. Esto minimiza riesgos ante incertidumbre y falta de una tendencia clara definida.",
+        "incertidumbre": "ALTA"
+      },
+      "resultado_gestor": "ESPERAR"
+    },
+    {
+      "fecha": "2026-11-30T18:35:07.985847-05:00",
+      "vela_m5": "2026-11-30T18:30:00-05:00",
+      "respuesta_ia": {
+        "decision": "WAIT",
+        "contexto": "Análisis técnico multitemporal del XAUUSD muestra señales contradictorias en las distintas escalas temporales, con predominancia de tendencia bajista pero con estructuras y momentum mixtos en temporalidades mayores.",
+        "argumentos_favor": [
+          "Las temporalidades pequeñas (M1) presentan estructura bajista y momentum negativo.",
+          "Eventos recientes indican cambios a la baja (BOS y CHoCH bajistas).",
+          "El RSI en temporalidades menores está cerca de zona neutral con ligera presión bajista.",
+          "Volatilidad y ATR en niveles normales, lo que indica condiciones estables para un posible movimiento coherente."
+        ],
+        "argumentos_contra": [
+          "En M5 y H4 la estructura SMC es mayormente alcista, generando contradicción con la tendencia bajista menor.",
+          "El momentum en M5 y H4 es positivo, sugiriendo posible recuperación o lateralización.",
+          "Temporalidades mayores (M15, M30, H1) muestran tendencias indefinidas o mixtas, lo que dificulta una dirección clara.",
+          "Backtesting histórico muestra expectactivas negativas y resultados netos perdedores, aumentando la probabilidad de señales falsas.",
+          "Spread es bajo pero el análisis no indica una alta probabilidad de movimiento claro al alza o baja inmediata."
+        ],
+        "justificacion": "La predominancia de señales bajistas en las temporalidades menores, junto con la estructura bajista visible, podría indicar un impulso a la baja. Sin embargo, la estructura alcista y el momentum positivo en temporalidades mayores generan dudas sobre la sostenibilidad de dicho movimiento. La mezcla de tendencias y momentum en diferentes escalas temporales junto con un historial de backtesting negativo sugiere que no hay suficiente evidencia clara para ejecutar una operación en este momento. Por esta razón, la mejor hipótesis es esperar para conseguir mayor certeza y evitar señales contradictorias.",
+        "incertidumbre": "ALTA"
+      },
+      "resultado_gestor": "ESPERAR"
+    },
+    {
+      "fecha": "2026-11-30T18:53:25.961157-05:00",
+      "vela_m5": "2026-11-30T18:45:00-05:00",
+      "respuesta_ia": {
+        "decision": "WAIT",
+        "contexto": "Análisis multitemporal y estado actual del XAUUSD indica señales mixtas con predominancia bajista en corto plazo pero contradicciones en temporalidades mayores.",
+        "argumentos_favor": [
+          "La tendencia en temporalidades cortas (M1 y M5) es mayormente bajista con Momentum negativo, RSI en sobreventa en M1 y eventos recientes bajistas (BOS y CHoCH bajistas).",
+          "La estructura SMC en M1 confirma bajista, apoyando la continuación de la presión vendedora en el corto plazo.",
+          "El spread es bajo (0.2), calidad de datos normal, favorable para análisis técnico.",
+          "El ATR y volatilidad están en niveles normales, sin indicios de fuerte presión inmediata alcista."
+        ],
+        "argumentos_contra": [
+          "En temporalidades mayores (M15, M30, H1) la tendencia es indefinida o mixta con momentum variable, creando incertidumbre.",
+          "El M5 muestra estructura SMC alcista, contraponiendo la mayoría de temporalidades menores bajistas.",
+          "Extrema volatilidad y estructura bajista en marcos mayores (H4 y D1) no generan señales claras de reversión a corto plazo, pero tampoco impulsa un impulso fuerte bajista inmediato.",
+          "Backtesting histórico muestra baja tasa de éxito y pérdidas netas, lo que aconseja precaución y preferencia por esperar confirmaciones."
+        ],
+        "justificacion": "Aunque el corto plazo muestra fuerza bajista, las señales en temporalidades mayores son mixtas e indecisas, generando un conflicto de indicadores. La ausencia de noticias y la calidad técnica de datos es buena pero no suficiente para definir una operación clara. El historial de backtesting negativo sugiere evitar tomar posiciones sin confirmación adicional que reduzca la incertidumbre.",
+        "incertidumbre": "ALTA"
+      },
+      "resultado_gestor": "ESPERAR"
+    },
+    {
+      "fecha": "2026-11-30T18:55:01.005489-05:00",
+      "vela_m5": "2026-11-30T18:50:00-05:00",
+      "respuesta_ia": {
+        "decision": "WAIT",
+        "contexto": "El análisis multitemporal de XAUUSD muestra una predominante tendencia bajista en temporalidades cortas (M1, M5) y estructura SMC bajista, con un RSI sobrevendido en M1, pero en temporalidades mayores (M15, M30, H1) la tendencia es indefinida o mixta con momentum y RSI neutrales, mientras que en H4 predomina una estructura SMC alcista aunque con tendencia bajista, y en D1 la tendencia y estructura son bajistas con alta volatilidad. Los eventos recientes incluyen varios Break of Structure (BOS) bajistas en M1 y M5, y cambios de cambio (CHoCH) también bajistas, evidenciando presión vendedora, pero con contradicciones en marcos mayores que muestran indecisión o señales alcistas parciales. El spread es muy bajo (0.2) y la calidad de datos es buena, pero el backtesting histórico reporta resultados netos negativos y un profit factor menor a 1, indicando baja rentabilidad y alta incertidumbre en las señales. La volatilidad es normal salvo en el D1 donde es alta, y no hay noticias disponibles que puedan clarificar la dirección. En este contexto, la falta de sincronía clara entre temporalidades y el bajo rendimiento histórico aconsejan esperar antes de tomar una posición.",
+        "argumentos_favor": [
+          "Tendencias bajistas claras y estructura SMC bajista en temporalidades cortas (M1, M5), indicando presión de venta.",
+          "RSI en sobreventa en M1, sugiere posible continuación de presión vendedora.",
+          "Eventos recientes indican breaks de estructuras bajistas y cambios bajistas.",
+          "Spread bajo y volatilidad normal, lo que facilita entrada y salida si se confirmara movimiento."
+        ],
+        "argumentos_contra": [
+          "Temporalidades mayores muestran indefinición y señales alcistas parciales, generando contradicción en la estructura general.",
+          "Momentum positivo en temporalidades intermedias (M15, H4), que podría contrarrestar movimientos bajistas.",
+          "Backtesting histórico con resultados negativos y profit factor menor a 1, sugiriendo baja confiabilidad de señales.",
+          "Alta volatilidad en D1 genera incertidumbre adicional en dirección futura."
+        ],
+        "justificacion": "Dado el predominio de señales bajistas en marcos cortos y contradicciones en marcos mayores, junto a un histórico de backtesting no rentable y alta volatilidad diaria, la evidencia no es concluyente para tomar posición. Según las reglas establecidas, priorizar una decisión de espera para evitar exposición a señales contradictorias y condiciones inciertas es la opción más prudente.",
+        "incertidumbre": "MEDIA"
+      },
+      "resultado_gestor": "ESPERAR"
+    },
+    {
+      "fecha": "2026-11-30T19:00:29.019344-05:00",
+      "vela_m5": "2026-11-30T18:55:00-05:00",
+      "respuesta_ia": {
+        "decision": "WAIT",
+        "contexto": "El análisis multitemporal de XAUUSD muestra una tendencia bajista predominante en temporalidades cortas (M1, M5) y medias (M15, M30) con estructura SMC bajista y momentum negativo, indicando presión vendedora reciente. Sin embargo, en temporalidades mayores (H1 y H4) la tendencia es mixta o indefinida con estructuras contradictorias, mostrando eventos alcistas y bajistas recientes. El RSI en marcos menores muestra sobreventa, lo que puede indicar posible rebote a corto plazo, pero el momentum sigue negativo. La volatilidad es normal a alta en las temporalidades mayores, con soportes cercanos en niveles 3619 (M1, M5) y 3608 (H1, H4). Spread es bajo, pero no hay validación de machine learning y el backtesting previo indica resultados no rentables, preparados con pérdidas. No se dispone de noticias para considerar impacto fundamental.",
+        "argumentos_favor": [
+          "Tendencias bajistas fuertes en temporalidades menores con estructura SMC bajista.",
+          "Momentum negativo y múltiples eventos BOS y CHoCH bajistas recientes.",
+          "Soportes técnicos cercanos podrían actuar como referencia para un rebote.",
+          "Volatilidad normal, spread bajo que facilita entradas/ salidas rápidas.",
+          "El RSI en sobreventa sugiere posible corrección o consolidación."
+        ],
+        "argumentos_contra": [
+          "Tendencias mixtas o indefinidas en temporalidades mayores que generan incertidumbre.",
+          "Estructura SMC contradictoria en marcos H1 y H4, con cambios recientes de tendencia.",
+          "Momentum negativo persistente sin señales claras de reversión alcista.",
+          "Backtesting previo muestra resultados perdedores, indicando baja confiabilidad del modelo.",
+          "Falta de noticias e influencias fundamentales visibles, limitando contexto externo."
+        ],
+        "justificacion": "Dado que la mayoría de las señales técnicas en temporalidades bajas indican presión vendedora, pero las señales en temporalidades mayores y la estructura de mercado son mixtas y contradictorias, se genera incertidumbre sobre la evolución inmediata del precio. La presencia de RSI en zona de sobreventa y soportes técnicos puede ocasionar rebotes o consolidaciones, pero no hay evidencia clara para tomar posiciones definidas. Además, la falta de validación de máquina y el historial negativo de backtesting aconsejan prudencia al simular. Por lo tanto, la decisión lógica es esperar más confirmaciones que reduzcan la incertidumbre antes de posicionarse en BUY o SELL.",
+        "incertidumbre": "MEDIA"
+      },
+      "resultado_gestor": "ESPERAR"
+    }
+  ],
+  "intentos_ia_dia": 7,
+  "ultima_vela_intentada": "2026-11-30T18:55:00-05:00"
+}

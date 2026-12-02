@@ -1,0 +1,21 @@
+AI GOLD TRADER V2.0 BETA | EXNESS DEMO EXCLUSIVAMENTE
+
+INSTALACIÓN
+Extrae los archivos dentro de la carpeta AI_Gold_Trader, al lado de motor_gold.py (motor V1.3 ya corregido). No reemplaza archivos anteriores. Cierra la interfaz V1.3 y detén recolectores o cualquier otro proceso de trading. Abre MetaTrader 5 en la cuenta Exness DEMO USD dedicada. No uses una cuenta real.
+
+Ejecuta ai_gold_v2.py con el mismo Python que utilizas en el notebook. Requiere motor_gold.py, pandas, numpy, requests, OpenAI, MetaTrader5, tkinter. En Windows, puede requerir tzdata si no está disponible la base de zonas horarias.
+
+USO
+1. DIAGNÓSTICO: consulta cotizaciones y cuenta, calcula riesgo para BUY/SELL, sin API ni órdenes. Puedes dejar Algo Trading apagado.
+2. PREDICCIÓN SIN ÓRDENES: una consulta real OpenAI y registro de predicción, no envía órdenes incluso si la IA responde BUY/SELL. La clave se pide en la app y no se almacena.
+3. SESIÓN DEMO (1 máximo): sólo para cuenta demo dedicada, con permisos activados y confirmación explícita EJECUTAR DEMO V2. Una consulta y máximo un intento de apertura, nunca forzado. Se exige WAIT/ALTA/contradicción/alerta/fuente incompleta como veto. Se valida riesgo y order_check. Un ciclo termina al cierre por SL/TP, o intenta cerrar posición propia a los 15 minutos o al pulsar DETENER. El cierre puede fallar; verificar MT5 antes de salir. La aplicación no ejecuta la siguiente sesión por sí sola. La evaluación de la predicción comienza en la siguiente apertura M5, mientras que una operación demo empieza al ejecutarse: no son el mismo experimento.
+
+LÍMITES
+Tope de capital de cálculo $1000, o balance/equity inferiores; 1% riesgo estimado, 3% pérdidas diarias estimadas, máximo 0.01 lotes, SL de al menos 1 ATR M5, TP nominal 2x SL. Máximo 12 intentos API y 3 intentos de apertura diarios de esta aplicación (no suma los intentos del notebook ni V1.3), no horizontes solapados con predicciones_v2. Los límites no garantizan pérdidas máximas: faltan comisiones ex ante y existe riesgo de deslizamiento. El calendario BLS manual vence el 3 de diciembre de 2026 a las 00:00 hora Colombia; si vence, no autoriza órdenes, aunque el modo investigación continúa con información parcial. No es una estrategia validada, ni usa ML entrenado para decidir. No hay reentrenamiento automático.
+
+ARCHIVOS
+sesiones_v2: JSON por sesión con diagnóstico, predicción, plan y resultado. predicciones_v2: agrega predicciones, conserva las anteriores. intentos_app_v2: contador durable de intentos API. No modifica datos_bot ni motor_gold.py.
+Si aparece REVISAR_MT5, o quedan sesion.lock u orden_pendiente_revision.json después de un fallo, no repitas ni borres bloqueos: verifica todas las posiciones y órdenes en MT5 y revisa el informe. No cierres MT5 si el programa tiene una posición abierta. Si el terminal o la red fallan, la aplicación no puede garantizar cierre. SL/TP deben estar registrados en el servidor.
+
+PRUEBAS
+python -m unittest test_agt_v2 -v (simuladas, sin API ni órdenes reales). La interfaz gráfica no se ha ejecutado en Windows desde el entorno de desarrollo. Se reutiliza el motor V1.3 de tu carpeta, no incluido aquí. Adjunta el JSON de sesión para revisar resultados sin capturas.

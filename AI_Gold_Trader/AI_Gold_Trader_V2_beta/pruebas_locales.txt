@@ -1,0 +1,24 @@
+test_budget (test_agt_v2.Tests.test_budget) ... ok
+test_buy_sl (test_agt_v2.Tests.test_buy_sl) ... ok
+test_diag (test_agt_v2.Tests.test_diag) ... ok
+test_expired (test_agt_v2.Tests.test_expired) ... ok
+test_high_uncertainty (test_agt_v2.Tests.test_high_uncertainty) ... ok
+test_old_balance_block (test_agt_v2.Tests.test_old_balance_block) ... ok
+test_order_check (test_agt_v2.Tests.test_order_check) ... ok
+test_overlap (test_agt_v2.Tests.test_overlap) ... ok
+test_pending_marker (test_agt_v2.Tests.test_pending_marker) ... ok
+test_perms_block (test_agt_v2.Tests.test_perms_block) ... ok
+test_persistent_lock (test_agt_v2.Tests.test_persistent_lock) ... ok
+test_real_block (test_agt_v2.Tests.test_real_block) ... ok
+test_research (test_agt_v2.Tests.test_research) ... ok
+test_risk_block (test_agt_v2.Tests.test_risk_block) ... ok
+test_sell_sl (test_agt_v2.Tests.test_sell_sl) ... ok
+test_stale (test_agt_v2.Tests.test_stale) ... ok
+test_stop_active_close (test_agt_v2.Tests.test_stop_active_close) ... ok
+test_uncertain (test_agt_v2.Tests.test_uncertain) ... ok
+test_wait (test_agt_v2.Tests.test_wait) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.043s
+
+OK

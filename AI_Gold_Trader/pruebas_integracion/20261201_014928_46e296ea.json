@@ -1,0 +1,36 @@
+{
+  "inicio_utc": "2026-12-01T01:49:28.742719+00:00",
+  "modo": "CICLO_DEMO",
+  "simbolo": "XAUUSDm",
+  "estado": "ERROR_O_BLOQUEADO",
+  "envio_orden_intentado": false,
+  "conexion_mt5": {
+    "estado": "OK",
+    "servidor": "Exness-MT5Trial11",
+    "cuenta": "DEMO",
+    "bid": 3599.777,
+    "ask": 3599.977,
+    "edad_tick_s": -0.632155179977417
+  },
+  "openai": {
+    "estado": "OK",
+    "modelo": "gpt-4.1-mini",
+    "tokens_entrada": 11,
+    "tokens_salida": 2
+  },
+  "preflight": {
+    "bid": 3600.072,
+    "ask": 3600.272,
+    "spread": 0.1999999999998181,
+    "edad_tick_s": -0.8523142337799072,
+    "volumen": 0.01,
+    "sl": 3599.772,
+    "tp": 3601.272,
+    "riesgo_estimado_usd": 0.7,
+    "riesgo_maximo_usd": 0.9944,
+    "margen_estimado_usd": 1.8,
+    "order_check_retcode": 0
+  },
+  "error": "Ya existe un intento DEMO; revisar MT5 antes de repetir",
+  "fin_utc": "2026-12-01T01:49:29.831595+00:00"
+}

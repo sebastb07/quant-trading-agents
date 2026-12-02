@@ -1,0 +1,33 @@
+{
+  "cuenta": "DEMO",
+  "balance": 99.44,
+  "equity": 99.44,
+  "posiciones_abiertas": 0,
+  "ordenes_pendientes": 0,
+  "permisos": {
+    "trading_algoritmico": false,
+    "api_python": true,
+    "trading_cuenta": true,
+    "robots_cuenta": true
+  },
+  "transacciones": [
+    {
+      "Ticket": 623431994,
+      "Fecha Colombia": "2026-11-30T20:48:25.867000-05:00",
+      "Movimiento": "APERTURA",
+      "Motivo": "ALGORITMICO",
+      "Precio": 3603.787,
+      "Volumen": 0.01,
+      "Resultado neto": 0.0
+    },
+    {
+      "Ticket": 623432047,
+      "Fecha Colombia": "2026-11-30T20:48:27.578000-05:00",
+      "Movimiento": "SALIDA",
+      "Motivo": "STOP LOSS",
+      "Precio": 3603.2290000000003,
+      "Volumen": 0.01,
+      "Resultado neto": -0.56
+    }
+  ]
+}

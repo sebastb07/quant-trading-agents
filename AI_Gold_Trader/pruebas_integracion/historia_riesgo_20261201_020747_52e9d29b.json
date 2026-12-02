@@ -1,0 +1,46 @@
+{
+  "modo": "SOLO_LECTURA_DEMO",
+  "simbolo": "XAUUSDm",
+  "fecha_utc": "2026-12-01T02:07:47.885062+00:00",
+  "capital_referencia_usd": 99.44,
+  "tope_capital_motor_usd": 100.0,
+  "riesgo_maximo_usd": 0.9944,
+  "lote_minimo": 0.01,
+  "sensibilidad_usd_por_unidad": 1.0,
+  "reserva_precio": 0.2,
+  "velas_recibidas": 20000,
+  "velas_evaluadas": 19750,
+  "primera_vela_utc": "2026-08-20T06:10:00+00:00",
+  "ultima_vela_utc": "2026-12-01T02:00:00+00:00",
+  "velas_spread_desconocido": 0,
+  "velas_aptas_riesgo_spread": 0,
+  "porcentaje_apto_sobre_total": 0.0,
+  "porcentaje_apto_con_spread_conocido": 0.0,
+  "porcentaje_atr_solo_sin_costos": 0.0,
+  "percentiles_atr": {
+    "10": 3.0661657331779724,
+    "25": 3.6472990733072796,
+    "50": 4.477725782228218,
+    "75": 5.6635818576425665,
+    "90": 7.314815146263554,
+    "95": 8.485766249818692
+  },
+  "percentiles_equity_teorica_sin_tope": {
+    "10": 326.79,
+    "25": 384.90000000000003,
+    "50": 467.90000000000003,
+    "75": 586.5,
+    "90": 751.6,
+    "95": 868.6999999999999
+  },
+  "ordenes_enviadas": 0,
+  "consultas_openai": 0,
+  "limitaciones": [
+    "Filtro aproximado de riesgo y spread, no backtest ni autorización de operaciones.",
+    "ATR al cierre de cada vela, spread histórico de la vela, no cotización ejecutable posterior.",
+    "Sensibilidad y restricciones del broker actuales aplicadas a datos históricos.",
+    "Sin comisiones, swaps, margen histórico ni verificación de señales de IA.",
+    "Equity teórica sin tope es una comparación matemática, no una recomendación de capital. El motor sigue limitado a USD 100.",
+    "No se puede garantizar una pérdida máxima con un SL."
+  ]
+}

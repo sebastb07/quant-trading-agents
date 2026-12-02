@@ -1,0 +1,54 @@
+{
+  "inicio_utc": "2026-12-01T01:48:09.593383+00:00",
+  "modo": "CICLO_DEMO",
+  "simbolo": "XAUUSDm",
+  "estado": "CICLO_DEMO_CONFIRMADO",
+  "envio_orden_intentado": true,
+  "conexion_mt5": {
+    "estado": "OK",
+    "servidor": "Exness-MT5Trial11",
+    "cuenta": "DEMO",
+    "bid": 3602.125,
+    "ask": 3602.325,
+    "edad_tick_s": -0.736048698425293
+  },
+  "openai": {
+    "estado": "OK",
+    "modelo": "gpt-4.1-mini",
+    "tokens_entrada": 11,
+    "tokens_salida": 2
+  },
+  "preflight": {
+    "bid": 3603.587,
+    "ask": 3603.787,
+    "spread": 0.1999999999998181,
+    "edad_tick_s": -0.7167367935180664,
+    "volumen": 0.01,
+    "sl": 3603.287,
+    "tp": 3604.787,
+    "riesgo_estimado_usd": 0.7,
+    "riesgo_maximo_usd": 1.0,
+    "margen_estimado_usd": 1.8,
+    "order_check_retcode": 0
+  },
+  "apertura": {
+    "retcode": 10009,
+    "order": 784542113,
+    "deal": 623431994,
+    "volume": 0.01,
+    "price": 3603.787,
+    "comment": "ok"
+  },
+  "ticket_posicion": 784542113,
+  "identificador_posicion": 784542113,
+  "posiciones_propias_restantes": 0,
+  "ordenes_activas_restantes": 0,
+  "historial": {
+    "entradas": 1,
+    "salidas": 1,
+    "volumen_entrada": 0.01,
+    "volumen_salida": 0.01
+  },
+  "resultado_neto_usd": -0.56,
+  "fin_utc": "2026-12-01T01:48:36.125637+00:00"
+}
